@@ -18,7 +18,7 @@
   <parent>
     <groupId>org.nightcode.yaranga</groupId>
     <artifactId>yaranga-parent</artifactId>
-    <version>0.12.12</version>
+    <version>0.12.14-SNAPSHOT</version>
   </parent>
 
   <artifactId>yaranga-api</artifactId>
@@ -86,7 +86,7 @@
           <clearOutputDirectory>false</clearOutputDirectory>
           <outputDirectory>src</outputDirectory>
           <protoSourceRoot>src</protoSourceRoot>
-          <protocArtifact>com.google.protobuf:protoc:4.33.4:exe:${os.detected.classifier}</protocArtifact>
+          <protocArtifact>com.google.protobuf:protoc:${protobuf.version}:exe:${os.detected.classifier}</protocArtifact>
         </configuration>
       </plugin>
     </plugins>
